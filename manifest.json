@@ -1,12 +1,26 @@
 {
-  "name": "АвтоРешение",
+  "id": "./",
+  "name": "АвтоРешение — помощь водителю",
   "short_name": "АвтоРешение",
-  "description": "Поиск решений автомобильных проблем на YouTube",
+  "description": "VIN по фото, госномер, коды ошибок, видео ремонта, эвакуатор, запчасти и заправки рядом",
   "lang": "ru",
+  "dir": "ltr",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#0a1630",
   "theme_color": "#0a1630",
-  "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]
+  "categories": ["auto", "utilities", "travel"],
+  "icons": [
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"},
+    {"src": "img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Эвакуатор и сервис рядом", "short_name": "Эвакуатор", "url": "./index.html#tow", "icons": [{"src": "img/icon-192.png", "sizes": "192x192"}]},
+    {"name": "Расшифровать VIN", "short_name": "VIN", "url": "./index.html#form", "icons": [{"src": "img/icon-192.png", "sizes": "192x192"}]},
+    {"name": "Запчасти рядом", "short_name": "Запчасти", "url": "./index.html#parts", "icons": [{"src": "img/icon-192.png", "sizes": "192x192"}]}
+  ]
 }
